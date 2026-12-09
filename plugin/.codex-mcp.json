@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "futmcp": {
+      "type": "streamable-http",
+      "url": "https://futmcp.com/mcp"
+    },
+    "futmcp_browser": {
+      "type": "stdio",
+      "command": "./browser/futmcp-browser",
+      "cwd": ".",
+      "env_vars": [
+        "HOME",
+        "PATH"
+      ],
+      "startup_timeout_sec": 20,
+      "tool_timeout_sec": 900
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "futmcp",
+  "version": "0.4.0",
+  "description": "An assistant for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data.",
+  "author": {
+    "name": "futmcp",
+    "url": "https://futmcp.com"
+  },
+  "homepage": "https://futmcp.com/chatgpt",
+  "repository": "https://github.com/futmcp/chatgpt-plugin",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.codex-mcp.json",
+  "interface": {
+    "displayName": "futmcp",
+    "shortDescription": "EA FC club assistant: SBCs, buy and sell, packs, prices",
+    "developerName": "futmcp",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://futmcp.com/chatgpt",
+    "privacyPolicyURL": "https://futmcp.com/privacy",
+    "termsOfServiceURL": "https://futmcp.com/terms",
+    "defaultPrompt": [
+      "What is my club worth?"
+    ]
+  }
+}
