@@ -14,8 +14,13 @@ You need a Mac, the ChatGPT desktop app and the EA SPORTS FC Ultimate Team Web A
 your own EA account. The plugin downloads the futmcp browser (Chromium, about 180 MB) once, on first use. No Chrome is
 needed.
 
-Run the install command from https://futmcp.com/chatgpt in Terminal. Then restart the ChatGPT app, open Plugins and
-install futmcp. Ask: "What do I do in my club today?"
+Run this command in Terminal (from https://futmcp.com/chatgpt):
+
+```
+curl -fsSL https://futmcp.com/install-chatgpt.sh | sh
+```
+
+Then restart the ChatGPT app, open Plugins and install futmcp. Ask: "What do I do in my club today?"
 
 Update: Run the install command again, then restart ChatGPT.
 
