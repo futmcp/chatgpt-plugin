@@ -1,6 +1,6 @@
 {
   "name": "futmcp",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "An assistant for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data.",
   "author": {
     "name": "futmcp",
@@ -26,6 +26,9 @@
     "termsOfServiceURL": "https://futmcp.com/terms",
     "defaultPrompt": [
       "What is my club worth?"
-    ]
+    ],
+    "brandColor": "#C6F432",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
   }
 }
