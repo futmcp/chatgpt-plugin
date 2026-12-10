@@ -1,6 +1,6 @@
 # futmcp browser
 
-`plugin/browser/futmcp-browser` is the futmcp browser server. It is built from the source in https://github.com/futmcp/browser at the tag `futmcp-browser--v0.9.1`.
+`plugin/browser/futmcp-browser` is the futmcp browser server. It is built from the source in https://github.com/futmcp/browser at the tag `futmcp-browser--v0.10.0`.
 
 ```
 6edb8c9025943dc6cd5c11e3a7968516c024ceb4c294ffabb6f9f2e976d73347  futmcp-browser
@@ -9,8 +9,8 @@
 How to check the file:
 
 1. `shasum -a 256 plugin/browser/futmcp-browser` prints the `futmcp-browser` value above.
-2. Check out the tag `futmcp-browser--v0.9.1` of https://github.com/futmcp/browser and build it as its README says. The build gives the same sha256.
-3. The release `futmcp-browser--v0.9.1` of https://github.com/futmcp/browser has the asset `futmcp-browser-0.9.1.sha256` with the same value.
+2. Check out the tag `futmcp-browser--v0.10.0` of https://github.com/futmcp/browser and build it as its README says. The build gives the same sha256.
+3. The release `futmcp-browser--v0.10.0` of https://github.com/futmcp/browser has the asset `futmcp-browser-0.10.0.sha256` with the same value.
 
 The CI of this repository compares the shipped file with this file and with that release asset.
 
