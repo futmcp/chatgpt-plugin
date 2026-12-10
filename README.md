@@ -2,7 +2,7 @@
 
 An assistant for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data.
 
-A plugin for the ChatGPT desktop app on macOS. It solves Squad Building Challenges from your own club at the lowest coin
+A plugin for the ChatGPT desktop app on macOS and Windows. It solves Squad Building Challenges from your own club at the lowest coin
 cost, fills the squad, and buys only the cards you still need. It works in its own browser window, "futmcp".
 You see every step on the Web App screen.
 
@@ -18,13 +18,15 @@ Free. Unofficial. Not affiliated with Electronic Arts.
 
 ## Install
 
-You need a Mac, the ChatGPT desktop app in your Applications folder (open it once first) and an EA account that can use
-the EA SPORTS FC Ultimate Team Web App, the version of Ultimate Team that runs in a web browser. You sign in to the Web
-App with your own EA account. The plugin opens the Web App in a separate window of your Chrome or Edge, with its own profile.
-If the Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (Chromium, about 180 MB) once.
-Chromium is an open-source web browser. The install of the plugin downloads no browser.
+You need the ChatGPT desktop app and an EA account that can use the EA SPORTS FC Ultimate Team Web App, the version of
+Ultimate Team that runs in a web browser. You sign in to the Web App with your own EA account. The plugin opens the Web
+App in a separate window of your Chrome or Edge, with its own profile. If a Mac has no Chrome or Edge, the plugin asks
+you first, then downloads the futmcp browser (Chromium, about 180 MB) once. Chromium is an open-source web browser.
+Windows has Edge, so on Windows the plugin downloads no browser. The install of the plugin downloads no browser.
 
-You add the plugin with one command in Terminal, an app that is on every Mac and runs a line of text that you paste.
+### Mac
+
+You need the ChatGPT desktop app in your Applications folder (open it once first). You add the plugin with one command in Terminal, an app that is on every Mac and runs a line of text that you paste.
 To open Terminal, press the Command and Space keys together, type Terminal and press Return. Copy the command below. Then click in the
 Terminal window, press Command and V to paste it, and press Return:
 
@@ -35,6 +37,16 @@ curl -fsSL https://futmcp.com/install-chatgpt.sh | sh
 Then quit ChatGPT (click its window and press Command and Q) and open it again. In the sidebar, click **Plugins**. Find
 **futmcp** in the list. If ChatGPT lets you choose a marketplace (a list of plugins), choose **futmcp**. If futmcp shows
 an install button, click it. You see futmcp in your installed plugins.
+
+### Windows
+
+1. Install the app **ChatGPT** by OpenAI from the Microsoft Store (the app with ChatGPT Work and Codex), open it and
+   sign in. The older app "ChatGPT Classic" cannot run the plugin.
+2. Download the plugin file:
+   https://github.com/futmcp/chatgpt-plugin/releases/latest/download/futmcp-chatgpt-plugin.zip
+3. In ChatGPT, click **Plugins** in the sidebar. Click **Add**, then **Upload plugin archive**. Choose the file
+   `futmcp-chatgpt-plugin.zip` and click **Add plugin**.
+4. Click the **Personal** tab. Click **+** next to **futmcp**. You see futmcp in your installed plugins.
 
 Full guide: https://futmcp.com/chatgpt
 
@@ -62,15 +74,16 @@ Edge, the plugin asks you first, then downloads the futmcp browser once. Sign in
 ## The Web App window
 
 The plugin opens the Web App in a separate window without tabs. It uses, in this order: the futmcp browser, if it is
-already installed (a renamed Chromium with the title prefix "futmcp" and the futmcp icon in the Dock); else your Chrome,
-then your Edge. Chrome and Edge get a profile of their own in `~/.futmcp`: the plugin never uses your own browser
-profile. If the Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (about 180 MB) once. You sign in to the EA Web App in this window yourself. The browser server file and how to check it:
+already installed on a Mac (a renamed Chromium with the title prefix "futmcp" and the futmcp icon in the Dock); else your
+Chrome, then your Edge. Chrome and Edge get a profile of their own in `~/.futmcp` (on Windows, the folder `.futmcp` in
+your user folder): the plugin never uses your own browser profile. If a Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (about 180 MB) once. You sign in to the EA Web App in this window yourself. The browser server file and how to check it:
 [BROWSER.md](BROWSER.md).
 The plugin never types a password or a code.
 
 ## Platform
 
-Mac only. There is no Windows version yet.
+macOS (Apple Silicon or Intel) and Windows (x86-64). On Windows the plugin uses Edge or Chrome and never downloads a
+browser.
 
 ## Skills
 
@@ -93,7 +106,8 @@ actions in order, and hands each one to the skill that does it.
 
 ## Update
 
-Run the install command again, then restart ChatGPT.
+On a Mac, run the install command again, then restart ChatGPT. On Windows, download the plugin file again and upload it
+as in the install steps.
 
 ## Data and privacy
 

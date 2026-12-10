@@ -1,17 +1,18 @@
 # futmcp browser
 
-`plugin/browser/futmcp-browser` is the futmcp browser server. It is built from the source in https://github.com/futmcp/browser at the tag `futmcp-browser--v0.10.0`.
+`plugin/browser/futmcp-browser` is the futmcp browser server for macOS, and `plugin/browser/futmcp-browser.exe` the same server for Windows. It is built from the source in https://github.com/futmcp/browser at the tag `futmcp-browser--v0.11.0`.
 
 ```
-6edb8c9025943dc6cd5c11e3a7968516c024ceb4c294ffabb6f9f2e976d73347  futmcp-browser
+1069ae85627561ed471dda2a7d0032092929c654913b60010e701909724e61b3  futmcp-browser
+d5e48af8c64783bae59c237dd4afc0b04647536a36e1e5d3cbd3f56df1aeebf7  futmcp-browser.exe
 ```
 
 How to check the file:
 
-1. `shasum -a 256 plugin/browser/futmcp-browser` prints the `futmcp-browser` value above.
-2. Check out the tag `futmcp-browser--v0.10.0` of https://github.com/futmcp/browser and build it as its README says. The build gives the same sha256.
-3. The release `futmcp-browser--v0.10.0` of https://github.com/futmcp/browser has the asset `futmcp-browser-0.10.0.sha256` with the same value.
+1. `shasum -a 256 plugin/browser/futmcp-browser` prints the `futmcp-browser` value above. `shasum -a 256 plugin/browser/futmcp-browser.exe` prints the `futmcp-browser.exe` value.
+2. Check out the tag `futmcp-browser--v0.11.0` of https://github.com/futmcp/browser and build it as its README says. The build gives the same sha256.
+3. The release `futmcp-browser--v0.11.0` of https://github.com/futmcp/browser has the asset `futmcp-browser-0.11.0.sha256` with the same value.
 
 The CI of this repository compares the shipped file with this file and with that release asset.
 
-The server uses your Chrome or Edge in a separate window with its own profile. Only when the Mac has neither, and only after you say yes, it downloads the futmcp browser (Chromium, about 180 MB) once. See the README of https://github.com/futmcp/browser.
+The server uses your Chrome or Edge in a separate window with its own profile. Only when a Mac has neither, and only after you say yes, it downloads the futmcp browser (Chromium, about 180 MB) once. Windows has no download: Edge comes with Windows. See the README of https://github.com/futmcp/browser.

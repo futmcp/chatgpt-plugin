@@ -57,6 +57,12 @@ jobs:
             echo "BROWSER.md names '$want', the shipped server file is $got"; exit 1
           fi
           echo "sha256=$got" >> "$GITHUB_OUTPUT"
+          wgot=$(sha256sum plugin/browser/futmcp-browser.exe | cut -d' ' -f1)
+          wwant=$(awk '$2 == "futmcp-browser.exe" { print $1 }' BROWSER.md)
+          echo "futmcp-browser.exe: $wgot"
+          if [ -z "$wwant" ] || [ "$wgot" != "$wwant" ]; then
+            echo "BROWSER.md names '$wwant', the shipped Windows server file is $wgot"; exit 1
+          fi
       - name: The futmcp/browser release has the same sha256
         run: |
           v=$(jq -r .version plugin/.codex-plugin/plugin.json)

@@ -8,7 +8,7 @@ Free. Unofficial. Not affiliated with Electronic Arts.
 
 ## Install
 
-Run this command in Terminal (macOS and the ChatGPT desktop app are needed; full guide: https://futmcp.com/chatgpt):
+On a Mac, run this command in Terminal (the ChatGPT desktop app is needed; full guide: https://futmcp.com/chatgpt):
 
 ```
 curl -fsSL https://futmcp.com/install-chatgpt.sh | sh
@@ -16,8 +16,10 @@ curl -fsSL https://futmcp.com/install-chatgpt.sh | sh
 
 Then restart the ChatGPT app, open Plugins and find futmcp in the list: if ChatGPT lets you choose a marketplace (a list of plugins), choose futmcp, and if futmcp shows an install button, click it.
 
-The plugin opens the Web App in a separate window of your Chrome or Edge, with its own profile. If the Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (Chromium, about 180 MB) once.
-Update: Run the install command again, then restart ChatGPT.
+On Windows, download https://github.com/futmcp/chatgpt-plugin/releases/latest/download/futmcp-chatgpt-plugin.zip, then in the ChatGPT app (from the Microsoft Store) click Plugins, Add, Upload plugin archive, choose the file and click Add plugin. On the Personal tab, click + next to futmcp.
+
+The plugin opens the Web App in a separate window of your Chrome or Edge, with its own profile. If a Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (Chromium, about 180 MB) once.
+Update: on a Mac, run the install command again, then restart ChatGPT; on Windows, upload the new plugin file.
 The plugin works in its own browser window "futmcp"; its files are in `~/.futmcp` (delete the folder to remove them).
 
 ## Start here
