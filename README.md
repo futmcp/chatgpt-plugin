@@ -8,23 +8,70 @@ You see every step on the Web App screen.
 
 Free. Unofficial. Not affiliated with Electronic Arts.
 
+## What it can do
+
+- Gives a short plan of what to do in your club today.
+- Tells you which SBCs are worth doing in your club, and solves one from your own cards at the lowest coin cost.
+- Fills the squad in the Web App and buys only the cards you still need.
+- Helps with packs, rewards and the cards you can sell.
+- Tells you what is new from EA and what ends soon, and looks up card prices.
+
 ## Install
 
-You need a Mac, the ChatGPT desktop app and the EA SPORTS FC Ultimate Team Web App. You sign in to the Web App with
-your own EA account. The plugin downloads the futmcp browser (Chromium, about 180 MB) once, on first use. No Chrome is
-needed.
+You need a Mac, the ChatGPT desktop app in your Applications folder (open it once first) and an EA account that can use
+the EA SPORTS FC Ultimate Team Web App, the version of Ultimate Team that runs in a web browser. You sign in to the Web
+App with your own EA account. The plugin downloads the futmcp browser (Chromium, about 180 MB) once, on first use. Chromium is an
+open-source web browser. No Chrome is needed.
 
-Run this command in Terminal (from https://futmcp.com/chatgpt):
+You add the plugin with one command in Terminal, an app that is on every Mac and runs a line of text that you paste.
+To open Terminal, press the Command and Space keys together, type Terminal and press Return. Copy the command below. Then click in the
+Terminal window, press Command and V to paste it, and press Return:
 
 ```
 curl -fsSL https://futmcp.com/install-chatgpt.sh | sh
 ```
 
-Then restart the ChatGPT app, open Plugins and install futmcp. Ask: "What do I do in my club today?"
+Then quit ChatGPT (click its window and press Command and Q) and open it again. In the sidebar, click **Plugins**. Find
+**futmcp** in the list. If ChatGPT lets you choose a marketplace (a list of plugins), choose **futmcp**. If futmcp shows
+an install button, click it. You see futmcp in your installed plugins.
 
-Update: Run the install command again, then restart ChatGPT.
+Full guide: https://futmcp.com/chatgpt
 
-## What it does
+## Your first question
+
+Start a new chat in ChatGPT and ask:
+
+```
+What is worth doing in my club today?
+```
+
+ChatGPT asks you to approve the futmcp tools **open** and **run_js**. A tool is an action of the plugin: **open** opens
+the EA FC Web App in the futmcp window, and **run_js** lets the plugin read and use the Web App page in that window.
+Approve them. The first time only, the plugin downloads the futmcp browser. Then a browser window of its own named
+"futmcp" opens with the EA FC Web App in it. Sign in to EA in that
+window yourself.
+
+## You stay in control
+
+- Nothing is hidden. Each buy, listing, pack and submit shows on the Web App screen, in a feed of actions on that screen,
+  and in a session report.
+- Coins are spent, an SBC is submitted, a card is sold or quick sold, and a pack is opened only after your yes to the
+  exact plan: the cards, the max price of each, the total.
+- Your best cards are held back, and cards you name to protect are never given away.
+
+## The futmcp window
+
+The plugin opens its own browser window, "futmcp": a renamed Chromium with its own profile named "futmcp", the title
+prefix "futmcp" and the futmcp icon in the Dock. It is a separate window without tabs and never uses another browser
+or its profile. You sign in to the EA Web App in this window yourself. The browser server file and how to check it:
+[BROWSER.md](BROWSER.md).
+The plugin never types a password or a code.
+
+## Platform
+
+Mac only. There is no Windows version yet.
+
+## Skills
 
 | Skill | Use it to |
 |---|---|
@@ -39,25 +86,13 @@ Update: Run the install command again, then restart ChatGPT.
 | `card-prices` | look up card prices, versions, sales and price history (no Web App) |
 | `ea-news` | see what is new from EA: new SBCs and promos, what is live now, and what ends within 48 hours (no Web App) |
 
-Start with "What do I do in my club today?". The `club-assistant` skill first gives what is new from
+Start with "What is worth doing in my club today?". The `club-assistant` skill first gives what is new from
 EA and what ends soon, from futmcp.com, before the Web App is open. Then it reads your club once, shows at most five
 actions in order, and hands each one to the skill that does it.
 
-## The futmcp window
+## Update
 
-The plugin opens its own browser window, "futmcp": a renamed Chromium with its own profile named "futmcp", the title
-prefix "futmcp" and the futmcp icon in the Dock. It is a separate window without tabs and never uses another browser
-or its profile. You sign in to the EA Web App in this window yourself. The browser server file and how to check it:
-[BROWSER.md](BROWSER.md).
-The plugin never types a password or a code.
-
-## You stay in control
-
-- Nothing is hidden. Each buy, listing, pack and submit shows on the Web App screen, in a feed of actions on that screen,
-  and in a session report.
-- Coins are spent, an SBC is submitted, a card is sold or quick sold, and a pack is opened only after your yes to the
-  exact plan: the cards, the max price of each, the total.
-- Your best cards are held back, and cards you name to protect are never given away.
+Run the install command again, then restart ChatGPT.
 
 ## Data and privacy
 

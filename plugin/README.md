@@ -8,14 +8,21 @@ Free. Unofficial. Not affiliated with Electronic Arts.
 
 ## Install
 
-Run the install command from https://futmcp.com/chatgpt in Terminal (macOS and the ChatGPT desktop app are needed), then restart the ChatGPT app, open Plugins and install futmcp.
+Run this command in Terminal (macOS and the ChatGPT desktop app are needed; full guide: https://futmcp.com/chatgpt):
+
+```
+curl -fsSL https://futmcp.com/install-chatgpt.sh | sh
+```
+
+Then restart the ChatGPT app, open Plugins and find futmcp in the list: if ChatGPT lets you choose a marketplace (a list of plugins), choose futmcp, and if futmcp shows an install button, click it.
+
 The plugin downloads the futmcp browser (Chromium, about 180 MB) once, on first use. No Chrome is needed.
 Update: Run the install command again, then restart ChatGPT.
 The plugin works in its own browser window "futmcp"; its files are in `~/.futmcp` (delete the folder to remove them).
 
 ## Start here
 
-Ask "what do I do in my club today?" The `club-assistant` skill first gives what is new from EA and what ends
+Ask "What is worth doing in my club today?" The `club-assistant` skill first gives what is new from EA and what ends
 within 48 hours, before the Web App is open. Then it reads your club once, shows at most five actions in
 order, and hands each one to the skill that does it. Every action that spends coins, submits an SBC, sells a card or
 opens a pack waits for your yes.
