@@ -44,7 +44,8 @@ an install button, click it. You see futmcp in your installed plugins.
    sign in. The older app "ChatGPT Classic" cannot run the plugin.
 2. Download the plugin file:
    https://github.com/futmcp/chatgpt-plugin/releases/latest/download/futmcp-chatgpt-plugin.zip
-3. In ChatGPT, click **Plugins** in the sidebar. Click **Add**, then **Upload plugin archive**. Choose the file
+3. In ChatGPT, click **Plugins** in the sidebar (in a narrow window: the icon of the page **Customize**, item
+   **Plugins**). Click **Add**, then **Upload plugin archive**. Choose the file
    `futmcp-chatgpt-plugin.zip` and click **Add plugin**.
 4. Click the **Personal** tab. Click **+** next to **futmcp**. You see futmcp in your installed plugins.
 
