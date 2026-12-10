@@ -16,7 +16,7 @@ curl -fsSL https://futmcp.com/install-chatgpt.sh | sh
 
 Then restart the ChatGPT app, open Plugins and find futmcp in the list: if ChatGPT lets you choose a marketplace (a list of plugins), choose futmcp, and if futmcp shows an install button, click it.
 
-The plugin downloads the futmcp browser (Chromium, about 180 MB) once, on first use. No Chrome is needed.
+The plugin opens the Web App in a separate window of your Chrome or Edge, with its own profile. If the Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (Chromium, about 180 MB) once.
 Update: Run the install command again, then restart ChatGPT.
 The plugin works in its own browser window "futmcp"; its files are in `~/.futmcp` (delete the folder to remove them).
 

@@ -1,7 +1,7 @@
 # How it works
 
 ```text
-You ── ask ──▶ ChatGPT ── skill ──▶ loader in your Web App tab (the futmcp browser window)
+You ── ask ──▶ ChatGPT ── skill ──▶ loader in your Web App tab (a separate browser window)
 loader ── GET latest.json ──▶ futmcp.com      signature check
 loader ── GET sbc-<version>.js ──▶ futmcp.com  SHA-256 check ──▶ page code
 page code ── Web App functions ──▶ EA SPORTS FC Web App (your session, your screen)

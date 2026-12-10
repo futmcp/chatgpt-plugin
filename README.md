@@ -20,8 +20,9 @@ Free. Unofficial. Not affiliated with Electronic Arts.
 
 You need a Mac, the ChatGPT desktop app in your Applications folder (open it once first) and an EA account that can use
 the EA SPORTS FC Ultimate Team Web App, the version of Ultimate Team that runs in a web browser. You sign in to the Web
-App with your own EA account. The plugin downloads the futmcp browser (Chromium, about 180 MB) once, on first use. Chromium is an
-open-source web browser. No Chrome is needed.
+App with your own EA account. The plugin opens the Web App in a separate window of your Chrome or Edge, with its own profile.
+If the Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (Chromium, about 180 MB) once.
+Chromium is an open-source web browser. The install of the plugin downloads no browser.
 
 You add the plugin with one command in Terminal, an app that is on every Mac and runs a line of text that you paste.
 To open Terminal, press the Command and Space keys together, type Terminal and press Return. Copy the command below. Then click in the
@@ -46,10 +47,9 @@ What is worth doing in my club today?
 ```
 
 ChatGPT asks you to approve the futmcp tools **open** and **run_js**. A tool is an action of the plugin: **open** opens
-the EA FC Web App in the futmcp window, and **run_js** lets the plugin read and use the Web App page in that window.
-Approve them. The first time only, the plugin downloads the futmcp browser. Then a browser window of its own named
-"futmcp" opens with the EA FC Web App in it. Sign in to EA in that
-window yourself.
+the EA FC Web App in a separate window, and **run_js** lets the plugin read and use the Web App page in that window.
+Approve them. A separate window of your Chrome or Edge opens with the EA FC Web App in it. If the Mac has no Chrome or
+Edge, the plugin asks you first, then downloads the futmcp browser once. Sign in to EA in that window yourself.
 
 ## You stay in control
 
@@ -59,11 +59,12 @@ window yourself.
   exact plan: the cards, the max price of each, the total.
 - Your best cards are held back, and cards you name to protect are never given away.
 
-## The futmcp window
+## The Web App window
 
-The plugin opens its own browser window, "futmcp": a renamed Chromium with its own profile named "futmcp", the title
-prefix "futmcp" and the futmcp icon in the Dock. It is a separate window without tabs and never uses another browser
-or its profile. You sign in to the EA Web App in this window yourself. The browser server file and how to check it:
+The plugin opens the Web App in a separate window without tabs. It uses, in this order: the futmcp browser, if it is
+already installed (a renamed Chromium with the title prefix "futmcp" and the futmcp icon in the Dock); else your Chrome,
+then your Edge. Chrome and Edge get a profile of their own in `~/.futmcp`: the plugin never uses your own browser
+profile. If the Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (about 180 MB) once. You sign in to the EA Web App in this window yourself. The browser server file and how to check it:
 [BROWSER.md](BROWSER.md).
 The plugin never types a password or a code.
 
@@ -96,8 +97,8 @@ Run the install command again, then restart ChatGPT.
 
 ## Data and privacy
 
-- The plugin keeps its files in `~/.futmcp`: the futmcp browser and the profile of its window. To remove
-  all of it, quit the futmcp window first (Cmd-Q), then delete the folder `~/.futmcp`. The folder is shared
+- The plugin keeps its files in `~/.futmcp`: the profile of its Web App window and, if you agreed to the download, the
+  futmcp browser. To remove all of it, quit the Web App window that futmcp opened first (Cmd-Q), then delete the folder `~/.futmcp`. The folder is shared
   with the futmcp plugin in your other AI apps: deleting it also removes their futmcp browser and your EA login in it.
 - The page code reads your club in the page's memory in your own browser window. What goes to futmcp.com is in
   [docs/privacy.md](docs/privacy.md) and in the privacy policy: https://futmcp.com/privacy.
