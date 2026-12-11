@@ -1,9 +1,9 @@
-# futmcp for ChatGPT
+# FUTMCP for ChatGPT
 
 An assistant for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data.
 
 A plugin for the ChatGPT desktop app on macOS and Windows. It solves Squad Building Challenges from your own club at the lowest coin
-cost, fills the squad, and buys only the cards you still need. It works in its own browser window, "futmcp".
+cost, fills the squad, and buys only the cards you still need. It works in its own browser window, "FUTMCP".
 You see every step on the Web App screen.
 
 Free. Unofficial. Not affiliated with Electronic Arts.
@@ -21,7 +21,7 @@ Free. Unofficial. Not affiliated with Electronic Arts.
 You need the ChatGPT desktop app and an EA account that can use the EA SPORTS FC Ultimate Team Web App, the version of
 Ultimate Team that runs in a web browser. You sign in to the Web App with your own EA account. The plugin opens the Web
 App in a separate window of your Chrome or Edge, with its own profile. If a Mac has no Chrome or Edge, the plugin asks
-you first, then downloads the futmcp browser (Chromium, about 180 MB) once. Chromium is an open-source web browser.
+you first, then downloads the FUTMCP browser (Chromium, about 180 MB) once. Chromium is an open-source web browser.
 Windows has Edge, so on Windows the plugin downloads no browser. The install of the plugin downloads no browser.
 
 ### Mac
@@ -35,8 +35,8 @@ curl -fsSL https://futmcp.com/install-chatgpt.sh | sh
 ```
 
 Then quit ChatGPT (click its window and press Command and Q) and open it again. In the sidebar, click **Plugins**. Find
-**futmcp** in the list. If ChatGPT lets you choose a marketplace (a list of plugins), choose **futmcp**. If futmcp shows
-an install button, click it. You see futmcp in your installed plugins.
+**FUTMCP** in the list. If ChatGPT lets you choose a marketplace (a list of plugins), choose **FUTMCP**. If FUTMCP shows
+an install button, click it. You see FUTMCP in your installed plugins.
 
 ### Windows
 
@@ -47,7 +47,7 @@ an install button, click it. You see futmcp in your installed plugins.
 3. In ChatGPT, click **Plugins** in the sidebar (in a narrow window: the icon of the page **Customize**, item
    **Plugins**). Click **Add**, then **Upload plugin archive**. Choose the file
    `futmcp-chatgpt-plugin.zip` and click **Add plugin**.
-4. Click the **Personal** tab. Click **+** next to **futmcp**. You see futmcp in your installed plugins.
+4. Click the **Personal** tab. Click **+** next to **FUTMCP**. You see FUTMCP in your installed plugins.
 
 Full guide: https://futmcp.com/chatgpt
 
@@ -59,10 +59,10 @@ Start a new chat in ChatGPT and ask:
 What is worth doing in my club today?
 ```
 
-ChatGPT asks you to approve the futmcp tools **open** and **run_js**. A tool is an action of the plugin: **open** opens
+ChatGPT asks you to approve the FUTMCP tools **open** and **run_js**. A tool is an action of the plugin: **open** opens
 the EA FC Web App in a separate window, and **run_js** lets the plugin read and use the Web App page in that window.
 Approve them. A separate window of your Chrome or Edge opens with the EA FC Web App in it. If the Mac has no Chrome or
-Edge, the plugin asks you first, then downloads the futmcp browser once. Sign in to EA in that window yourself.
+Edge, the plugin asks you first, then downloads the FUTMCP browser once. Sign in to EA in that window yourself.
 
 ## You stay in control
 
@@ -74,10 +74,10 @@ Edge, the plugin asks you first, then downloads the futmcp browser once. Sign in
 
 ## The Web App window
 
-The plugin opens the Web App in a separate window without tabs. It uses, in this order: the futmcp browser, if it is
-already installed on a Mac (a renamed Chromium with the title prefix "futmcp" and the futmcp icon in the Dock); else your
+The plugin opens the Web App in a separate window without tabs. It uses, in this order: the FUTMCP browser, if it is
+already installed on a Mac (a renamed Chromium with the title prefix "FUTMCP ·" and the FUTMCP icon in the Dock); else your
 Chrome, then your Edge. Chrome and Edge get a profile of their own in `~/.futmcp` (on Windows, the folder `.futmcp` in
-your user folder): the plugin never uses your own browser profile. If a Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (about 180 MB) once. You sign in to the EA Web App in this window yourself. The browser server file and how to check it:
+your user folder): the plugin never uses your own browser profile. If a Mac has no Chrome or Edge, the plugin asks you first, then downloads the FUTMCP browser (about 180 MB) once. You sign in to the EA Web App in this window yourself. The browser server file and how to check it:
 [BROWSER.md](BROWSER.md).
 The plugin never types a password or a code.
 
@@ -96,6 +96,7 @@ browser.
 | `buy-cards` | buy the cards you name or the cards an SBC needs, at your max price |
 | `open-packs` | open your packs, claim rewards and objective rewards, sort the new cards and the unassigned pile |
 | `sell-cards` | find what to sell, list, relist expired lots, clear sold lots |
+| `snipe-cards` | buy cards below their market price: wait for a cheap lot and buy it within your max |
 | `club-value` | see what your club is worth and get a cleanup plan |
 | `web-app` | connect the Web App, find out why it does not work, get a session report |
 | `card-prices` | look up card prices, versions, sales and price history (no Web App) |
@@ -113,15 +114,15 @@ as in the install steps.
 ## Data and privacy
 
 - The plugin keeps its files in `~/.futmcp`: the profile of its Web App window and, if you agreed to the download, the
-  futmcp browser. To remove all of it, quit the Web App window that futmcp opened first (Cmd-Q), then delete the folder `~/.futmcp`. The folder is shared
-  with the futmcp plugin in your other AI apps: deleting it also removes their futmcp browser and your EA login in it.
+  FUTMCP browser. To remove all of it, quit the Web App window that FUTMCP opened first (Cmd-Q), then delete the folder `~/.futmcp`. The folder is shared
+  with the FUTMCP plugin in your other AI apps: deleting it also removes their FUTMCP browser and your EA login in it.
 - The page code reads your club in the page's memory in your own browser window. What goes to futmcp.com is in
   [docs/privacy.md](docs/privacy.md) and in the privacy policy: https://futmcp.com/privacy.
 - The plugin needs no futmcp.com account.
 
 ## Risk and disclaimer
 
-The futmcp plugin is an unofficial tool. It is not affiliated with, endorsed by, or sponsored by
+The FUTMCP plugin is an unofficial tool. It is not affiliated with, endorsed by, or sponsored by
 Electronic Arts Inc. EA, EA SPORTS, EA SPORTS FC and Ultimate Team are trademarks of
 Electronic Arts Inc. This repository contains no EA code, logos, card art or other EA assets.
 EA's rules restrict third-party tools and automation. Using this plugin may break those rules

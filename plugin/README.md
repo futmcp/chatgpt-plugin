@@ -1,4 +1,4 @@
-# futmcp plugin
+# FUTMCP plugin
 
 An assistant for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data.
 
@@ -14,13 +14,13 @@ On a Mac, run this command in Terminal (the ChatGPT desktop app is needed; full 
 curl -fsSL https://futmcp.com/install-chatgpt.sh | sh
 ```
 
-Then restart the ChatGPT app, open Plugins and find futmcp in the list: if ChatGPT lets you choose a marketplace (a list of plugins), choose futmcp, and if futmcp shows an install button, click it.
+Then restart the ChatGPT app, open Plugins and find FUTMCP in the list: if ChatGPT lets you choose a marketplace (a list of plugins), choose FUTMCP, and if FUTMCP shows an install button, click it.
 
 On Windows, download https://github.com/futmcp/chatgpt-plugin/releases/latest/download/futmcp-chatgpt-plugin.zip, then in the ChatGPT app (from the Microsoft Store) click Plugins, Add, Upload plugin archive, choose the file and click Add plugin. On the Personal tab, click + next to futmcp.
 
-The plugin opens the Web App in a separate window of your Chrome or Edge, with its own profile. If a Mac has no Chrome or Edge, the plugin asks you first, then downloads the futmcp browser (Chromium, about 180 MB) once.
+The plugin opens the Web App in a separate window of your Chrome or Edge, with its own profile. If a Mac has no Chrome or Edge, the plugin asks you first, then downloads the FUTMCP browser (Chromium, about 180 MB) once.
 Update: on a Mac, run the install command again, then restart ChatGPT; on Windows, upload the new plugin file.
-The plugin works in its own browser window "futmcp"; its files are in `~/.futmcp` (delete the folder to remove them).
+The plugin works in its own browser window "FUTMCP"; its files are in `~/.futmcp` (delete the folder to remove them).
 
 ## Start here
 
@@ -39,6 +39,7 @@ opens a pack waits for your yes.
 | `buy-cards` | buy the cards you name or the cards an SBC needs, at your max price |
 | `open-packs` | open your packs, claim rewards and objective rewards, sort the new cards and the unassigned pile |
 | `sell-cards` | find what to sell, list, relist expired lots, clear sold lots |
+| `snipe-cards` | buy cards below their market price: wait for a cheap lot and buy it within your max |
 | `club-value` | see what your club is worth and get a cleanup plan |
 | `web-app` | connect the Web App, find out why it does not work, get a session report |
 | `card-prices` | look up card prices, versions, sales and price history (no Web App) |
@@ -108,7 +109,7 @@ rules, and the installed skill tells the assistant to ignore any part of an upda
   pack report, sent once after each pack that the page opened: the pack id, the UTC day, and how many player cards
   of each rating and rarity came out. The report has no account, no item ids and no network address, and the server
   keeps only daily totals per pack.
-- The skills also call futmcp MCP tools from the chat (prices, sales, events, SBC lists). Those calls carry what the
+- The skills also call FUTMCP MCP tools from the chat (prices, sales, events, SBC lists). Those calls carry what the
   agent puts in them, for example a player name or card ids from your chat.
 - It keeps a small state in the tab's `sessionStorage` (the cards bought for an SBC with their card id, item id, name
   and price, one-click plans, submit locks and the account the state belongs to), so that work can go on after you
@@ -139,7 +140,7 @@ rules, and the installed skill tells the assistant to ignore any part of an upda
 
 ## Risk and disclaimer
 
-The futmcp plugin is an unofficial tool. It is not affiliated with, endorsed by, or sponsored by
+The FUTMCP plugin is an unofficial tool. It is not affiliated with, endorsed by, or sponsored by
 Electronic Arts Inc. EA, EA SPORTS, EA SPORTS FC and Ultimate Team are trademarks of
 Electronic Arts Inc. This repository contains no EA code, logos, card art or other EA assets.
 EA's rules restrict third-party tools and automation. Using this plugin may break those rules
