@@ -1,7 +1,7 @@
 {
   "name": "futmcp",
-  "version": "1.4.0",
-  "description": "An assistant for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data.",
+  "version": "1.4.1",
+  "description": "An AI agent for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data.",
   "author": {
     "name": "futmcp",
     "url": "https://futmcp.com"
@@ -12,8 +12,8 @@
   "skills": "./skills/",
   "mcpServers": "./.codex-mcp.json",
   "interface": {
-    "displayName": "FUTMCP · EA FC 27 Club Assistant FUT",
-    "shortDescription": "EA FC club assistant: SBCs, buy and sell, packs, prices",
+    "displayName": "FUTMCP · EA FC 27 AI Agent",
+    "shortDescription": "EA FC AI agent: SBCs, buy and sell, packs, prices",
     "developerName": "futmcp",
     "category": "Productivity",
     "capabilities": [
@@ -30,6 +30,6 @@
     "brandColor": "#C6F432",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png",
-    "longDescription": "An assistant for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data."
+    "longDescription": "An AI agent for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data."
   }
 }
