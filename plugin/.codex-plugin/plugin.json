@@ -1,6 +1,6 @@
 {
   "name": "futmcp",
-  "version": "1.6.2",
+  "version": "1.7.0",
   "description": "An AI agent for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data.",
   "author": {
     "name": "futmcp",
@@ -9,11 +9,19 @@
   "homepage": "https://futmcp.com/chatgpt",
   "repository": "https://github.com/futmcp/chatgpt-plugin",
   "license": "MIT",
+  "keywords": [
+    "ea-fc",
+    "ultimate-team",
+    "fut",
+    "sbc",
+    "sbc-solver",
+    "web-app"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.codex-mcp.json",
   "interface": {
-    "displayName": "FUTMCP · EA FC 27 FUT AI Agent",
-    "shortDescription": "EA FC FUT AI agent: SBCs, buy and sell, packs, prices",
+    "displayName": "FUTMCP: FUT AI Agent for FC 27",
+    "shortDescription": "AI agent for your FUT club",
     "developerName": "futmcp",
     "category": "Productivity",
     "capabilities": [
@@ -22,12 +30,16 @@
       "Write"
     ],
     "websiteURL": "https://futmcp.com/chatgpt",
+    "supportURL": "https://github.com/futmcp/chatgpt-plugin/issues",
     "privacyPolicyURL": "https://futmcp.com/privacy",
     "termsOfServiceURL": "https://futmcp.com/terms",
     "defaultPrompt": [
+      "What is new in Ultimate Team today?",
+      "Which SBCs are worth doing now?",
       "What is my club worth?"
     ],
-    "brandColor": "#C6F432",
+    "brandColor": "#4B7A00",
+    "brandColorDark": "#C6F432",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png",
     "longDescription": "An AI agent for your EA FC Ultimate Team club in the EA Web App: a plan of the day, what is new from EA, SBCs at the lowest coin cost, buy and sell cards, open packs, club value and card prices. Uses the futmcp.com market data."
