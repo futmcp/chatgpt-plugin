@@ -100,7 +100,7 @@ browser.
 | `sell-cards` | find what to sell, list, relist expired lots, clear sold lots |
 | `snipe-cards` | buy cards below their market price: wait for a cheap lot and buy it within your max |
 | `club-value` | see what your club is worth and get a cleanup plan |
-| `price-alerts` | get told when a card's price crosses your level: the alert waits in the chat (no phone message yet) |
+| `price-alerts` | get told when a card's price crosses your level: the alert waits in the chat, and comes to your Discord too when you connect it |
 | `web-app` | connect the Web App, find out why it does not work, get a session report |
 | `card-prices` | look up card prices, versions, sales and price history (no Web App) |
 | `ea-news` | see what is new from EA: new SBCs and promos, what is live now, and what ends within 48 hours (no Web App) |
